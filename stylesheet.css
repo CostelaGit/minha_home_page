@@ -79,6 +79,84 @@ p {
     font-size: 14px;
 }
 
+.certificacoes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.certificacao-coluna {
+    background: #ffffff;
+    color: #555866;
+    padding: 16px;
+}
+
+.certificacao-coluna h3 {
+    margin: 0 0 10px;
+    padding-bottom: 6px;
+    font-size: 16px;
+    border-bottom: 2px solid #b9bdd3;
+}
+
+.certificacao-coluna ol {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.certificacao-coluna li {
+    margin-bottom: 8px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.certificacao-coluna a {
+    color: #555866;
+    text-decoration: none;
+}
+
+.certificacao-coluna a:hover {
+    text-decoration: underline;
+}
+
+
+/* Tooltip styles */
+.link-tooltip {
+  position: relative; 
+  display: inline-block;
+  text-decoration: underline;
+  color: #0066cc;
+}
+
+.link-tooltip .caixa-texto {
+  visibility: hidden; 
+  opacity: 0;
+  width: 200px;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  
+  
+  position: absolute;
+  bottom: 125%; 
+  left: 50%;
+  transform: translateX(-50%);
+  
+  
+  transition: opacity 0.3s;
+  z-index: 1;
+}
+
+.link-tooltip:hover .caixa-texto {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+
 footer {
     margin-top: 35px;
     text-align: center;
@@ -101,7 +179,8 @@ footer p {
         font-size: 12px;
     }
 
-    .apresentacao {
+    .apresentacao,
+    .certificacoes-grid {
         grid-template-columns: 1fr;
     }
 
