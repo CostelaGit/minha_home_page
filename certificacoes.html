@@ -3,84 +3,197 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Certificações e cursos de Luiz Gustavo em Java, AWS, SQL e Git">
     <link rel="stylesheet" href="stylesheet.css">
-    <title>Luiz Gustavo | Portfólio</title>
+    <title>Certificações & Cursos | Luiz Gustavo</title>
 </head>
 <body>
-    <div class="portfolio">
-        <nav>
-            <a href="index.html">Sobre mim</a>
-            <a href="certificacoes.html">Certificações/Cursos</a>
-            <a href="projetos.html">Projetos</a>
-        </nav>
 
-        <main>
-            <h1>Certificações/Cursos</h1>
-            <div class="certificacoes-grid">
-                <div class="certificacao-coluna">
-                    <h3>Java</h3>
-                    <ul>
-                        <li>
-                            <a href="https://www.udemy.com/certificate/UC-210b11aa-43ef-4846-a9ed-a554655c81f9/"
-                            target="_blank">Java COMPLETO Programação Orientada a Objetos</a>
-                        </li>
-                        <li>
-                            <a href="/badge_java.png" target="_blank">
-                                Oracle Java Foundations: Training and Assessment
-                            </a>
-                        </li>
-                    </ul>
-                </div>
+    <!-- CABEÇALHO / NAVEGAÇÃO -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo-text">Luiz Gustavo<span>.dev</span></a>
+            <nav>
+                <a href="index.html">Sobre mim</a>
+                <a href="projetos.html">Projetos</a>
+                <a href="certificacoes.html" class="active">Certificações</a>
+            </nav>
+        </div>
+    </header>
 
-                <div class="certificacao-coluna">
-                    <h3>Spring Boot</h3>
-                    <ul>
-                        <li>
-                            <a href=""
-                            target="">Realizando</a>
-                        </li>
-                    </ul>
-                </div>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <div class="container">
 
-                <div class="certificacao-coluna">
-                    <h3>Git e GitHub</h3>
-                    <ol>
-                        <li>
-                            <a href="https://learn.microsoft.com/api/achievements/share/pt-br/LuizGustavo-0466/8VTB2LPW?sharingId=A30CFBEBDA5C9622" target="_blank">GitHub Foundations Parte 1 de 2</a>
-                        </li>
-                        <li>
-                            <a href="https://learn.microsoft.com/api/achievements/share/pt-br/LuizGustavo-0466/EGFNWQWP?sharingId=A30CFBEBDA5C9622" target="_blank">GitHub Foundations Parte 2 de 2</a>
-                        </li>
-                    </ol>
-                </div>
-
-                <div class="certificacao-coluna">
-                    <h3>SQL</h3>
-                    <ol>
-                        <li>
-                            <a href="https://www.udemy.com/certificate/UC-d28ac830-636e-4944-8ae0-4d3f702ed996/"
-                            target="_blank">Banco de Dados e SQL (MySql,OracleDB)</a>
-                        </li>
-                    </ol>
-                </div>
-                <div class="certificacao-coluna">
-                    <h3>AWS</h3>
-                    <ul>
-                        <li>
-                            <a href="https://www.treinaweb.com.br/certificado/GZTCET9FWYL7"
-                            target="_blank" class="link-tooltip">Formação AWS
-                            <span class="caixa-texto">S3, EC2, RDS, VPC, LAMBDA</span>
-                            </a>
-                            
-                        </li>
-                    </ul>
-                </div>
+            <div class="page-header">
+                <h1>Certificações & Cursos</h1>
+                <p>Formações complementares e credenciais técnicas obtidas e em andamento.</p>
             </div>
-        </main>
 
-        <footer>
-            <p>Contato: luizgustavolb2025@gmail.com</p>
-        </footer>
-    </div>
+            <div class="cert-grid">
+
+                <!-- CARD 1: JAVA -->
+                <article class="cert-card">
+                    <div>
+                        <div class="cert-card-header">
+                            <div class="cert-icon">☕</div>
+                            <h2 class="cert-category-title">Ecossistema Java</h2>
+                        </div>
+                        <ul class="cert-list">
+                            <li class="cert-item">
+                                <span class="cert-name">Oracle Java Foundations: Training and Assessment</span>
+                                <div class="cert-meta">
+                                    <span>Oracle Academy</span>
+                                    <a href="badge_java.png" target="_blank" class="cert-verify-link">
+                                        Ver Badge &nearr;
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-name">Java COMPLETO Programação Orientada a Objetos</span>
+                                <div class="cert-meta">
+                                    <span>Udemy (Nelio Alves)</span>
+                                    <a href="https://www.udemy.com/certificate/UC-210b11aa-43ef-4846-a9ed-a554655c81f9/" target="_blank" rel="noopener noreferrer" class="cert-verify-link">
+                                        Validar Certificado &nearr;
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- CARD 2: SPRING BOOT -->
+                <article class="cert-card">
+                    <div>
+                        <div class="cert-card-header">
+                            <div class="cert-icon">🌱</div>
+                            <h2 class="cert-category-title">Spring Boot & APIs</h2>
+                        </div>
+                        <ul class="cert-list">
+                            <li class="cert-item">
+                                <span class="cert-name">Desenvolvimento de APIs RESTful com Spring Boot</span>
+                                <div class="cert-meta">
+                                    <span class="tag">Em andamento / Prática</span>
+                                    <span style="color: var(--text-muted); font-size: 0.8rem;">Estudo contínuo</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- CARD 3: AWS / CLOUD -->
+                <article class="cert-card">
+                    <div>
+                        <div class="cert-card-header">
+                            <div class="cert-icon">☁️</div>
+                            <h2 class="cert-category-title">Cloud Computing (AWS)</h2>
+                        </div>
+                        <ul class="cert-list">
+                            <li class="cert-item">
+                                <span class="cert-name">Formação AWS (S3, EC2, RDS, VPC, Lambda)</span>
+                                <div class="cert-meta">
+                                    <span>TreinaWeb</span>
+                                    <a href="https://www.treinaweb.com.br/certificado/GZTCET9FWYL7" target="_blank" rel="noopener noreferrer" class="cert-verify-link">
+                                        Validar Certificado &nearr;
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- CARD 4: SQL & BANCO DE DADOS -->
+                <article class="cert-card">
+                    <div>
+                        <div class="cert-card-header">
+                            <div class="cert-icon">🗄️</div>
+                            <h2 class="cert-category-title">Banco de Dados & SQL</h2>
+                        </div>
+                        <ul class="cert-list">
+                            <li class="cert-item">
+                                <span class="cert-name">Banco de Dados e SQL (MySQL, OracleDB)</span>
+                                <div class="cert-meta">
+                                    <span>Udemy</span>
+                                    <a href="https://www.udemy.com/certificate/UC-d28ac830-636e-4944-8ae0-4d3f702ed996/" target="_blank" rel="noopener noreferrer" class="cert-verify-link">
+                                        Validar Certificado &nearr;
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- CARD 5: GIT & GITHUB -->
+                <article class="cert-card">
+                    <div>
+                        <div class="cert-card-header">
+                            <div class="cert-icon">🐙</div>
+                            <h2 class="cert-category-title">Git & GitHub</h2>
+                        </div>
+                        <ul class="cert-list">
+                            <li class="cert-item">
+                                <span class="cert-name">GitHub Foundations &mdash; Parte 1</span>
+                                <div class="cert-meta">
+                                    <span>Microsoft Learn</span>
+                                    <a href="https://learn.microsoft.com/api/achievements/share/pt-br/LuizGustavo-0466/8VTB2LPW?sharingId=A30CFBEBDA5C9622" target="_blank" rel="noopener noreferrer" class="cert-verify-link">
+                                        Validar Conquista &nearr;
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-name">GitHub Foundations &mdash; Parte 2</span>
+                                <div class="cert-meta">
+                                    <span>Microsoft Learn</span>
+                                    <a href="https://learn.microsoft.com/api/achievements/share/pt-br/LuizGustavo-0466/EGFNWQWP?sharingId=A30CFBEBDA5C9622" target="_blank" rel="noopener noreferrer" class="cert-verify-link">
+                                        Validar Conquista &nearr;
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- ======================================================================
+                     MODELO PARA NOVA CERTIFICAÇÃO (Fácil de manter e adicionar mais):
+                     Copie o bloco abaixo, desfaça os comentários e preencha com seus dados!
+                     ======================================================================
+                <article class="cert-card">
+                    <div>
+                        <div class="cert-card-header">
+                            <div class="cert-icon">🎓</div>
+                            <h2 class="cert-category-title">Nome da Categoria</h2>
+                        </div>
+                        <ul class="cert-list">
+                            <li class="cert-item">
+                                <span class="cert-name">Nome do Curso / Certificação</span>
+                                <div class="cert-meta">
+                                    <span>Instituição Emissora</span>
+                                    <a href="LINK_DO_CERTIFICADO" target="_blank" rel="noopener noreferrer" class="cert-verify-link">
+                                        Validar Certificado &nearr;
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+                ====================================================================== -->
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Luiz Gustavo. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="mailto:luizgustavolb2025@gmail.com">luizgustavolb2025@gmail.com</a>
+                <a href="https://www.linkedin.com/in/luiz-gustavo-p" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/CostelaGit" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
 </body>
 </html>

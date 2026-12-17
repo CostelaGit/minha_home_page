@@ -1,50 +1,194 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Luiz Gustavo - Desenvolvedor Backend Java | Estudante de Análise e Desenvolvimento de Sistemas">
     <link rel="stylesheet" href="stylesheet.css">
-    <title>Luiz Gustavo | Portfólio</title>
+    <title>Luiz Gustavo | Desenvolvedor Backend Java</title>
 </head>
-
 <body>
-    <div class="portfolio">
-        <nav>
-            <a href="index.html">Sobre mim</a>
-            <a href="certificacoes.html">Certificações/Cursos</a>
-            <a href="projetos.html">Projetos</a>
-        </nav>
 
-        <main>
-            <section id="sobre" class="apresentacao">
-                <img src="foto_34.png" alt="Foto de Luiz Gustavo">
+    <!-- CABEÇALHO / NAVEGAÇÃO -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo-text">Luiz Gustavo<span>.dev</span></a>
+            <nav>
+                <a href="index.html" class="active">Sobre mim</a>
+                <a href="projetos.html">Projetos</a>
+                <a href="certificacoes.html">Certificações</a>
+            </nav>
+        </div>
+    </header>
 
-                <div class="conteudo">
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <div class="container">
+
+            <!-- SEÇÃO HERO / APRESENTAÇÃO -->
+            <section class="hero">
+                <div class="hero-avatar">
+                    <img src="foto_34.png" alt="Foto de perfil de Luiz Gustavo">
+                </div>
+                <div class="hero-info">
+                    <div class="hero-badge-status">
+                        <span class="status-dot"></span> Disponível para oportunidades
+                    </div>
                     <h1>Luiz Gustavo</h1>
-                    <p>
-                        Estudante de Análise e Desenvolvimento de Sistemas
-                        na FICR.
+                    <div class="hero-role">Desenvolvedor Backend Java &bull; Estudante de ADS</div>
+                    <p class="hero-bio">
+                        Graduando em Análise e Desenvolvimento de Sistemas (FICR &bull; Embarque Digital). 
+                        Possuo sólida base prática em Infraestrutura e Suporte de TI, com atuação atual em sistemas ERP e foco total no desenvolvimento de software backend com <strong>Java, Spring Boot e bancos de dados relacionais</strong>.
                     </p>
-                    <p><a href="Curriculum_.pdf">Curriculo</a></p>
-                </div>
-                <div class="linkedin">
-                    <a href="https://www.linkedin.com/in/luiz-gustavo-p/" target="_blank">
-                        <img src="https://skillicons.dev/icons?i=linkedin" />
-                    </a>
-                </div>
-                <div class="github">
-                    <a href="https://github.com/CostelaGit" target="_blank">
-                        <img src="https://skillicons.dev/icons?i=github" />
-                    </a>
+                    <div class="hero-actions">
+                        <a href="Curriculum_.pdf" target="_blank" class="btn btn-primary">
+                            📄 Baixar Currículo (PDF)
+                        </a>
+                        <a href="projetos.html" class="btn btn-secondary">
+                            🚀 Ver Projetos
+                        </a>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/luiz-gustavo-p" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+                                <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn">
+                            </a>
+                            <a href="https://github.com/CostelaGit" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+                                <img src="https://skillicons.dev/icons?i=github" alt="GitHub">
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </section>
-        </main>
 
-        <footer>
-            <p>Contato: luizgustavolb2025@gmail.com</p>
-        </footer>
-    </div>
+            <!-- DESTAQUE HACKATHON -->
+            <section class="award-highlight">
+                <div class="award-icon">🏆</div>
+                <div class="award-text">
+                    <h3>4º Lugar no Hackathon B3 + Oracle</h3>
+                    <h3>4º Lugar no Hackathon (AKCIT Camp 2026)</h3>
+                    <p>
+                        Co-desenvolvimento do <strong>Zelo</strong>: ecossistema multiagente de inteligência artificial voltado para a atenção básica do SUS no Recife.
+                        <a href="projetos.html#zelo">Conheça o projeto na aba Projetos &rarr;</a>
+                    </p>
+                </div>
+            </section>
+
+            <!-- COMPETÊNCIAS / STACK TÉCNICA -->
+            <section>
+                <h2 class="section-title">Competências Técnicas</h2>
+                <div class="skills-grid">
+                    <!-- Backend -->
+                    <div class="skill-category">
+                        <h3>☕ Backend & Linguagens</h3>
+                        <div class="skill-tags">
+                            <span class="tag tag-highlight">Java</span>
+                            <span class="tag tag-highlight">Spring Boot</span>
+                            <span class="tag">Programação Orientada a Objetos</span>
+                            <span class="tag">REST APIs</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Python</span>
+                        </div>
+                    </div>
+
+                    <!-- Dados e Cloud -->
+                    <div class="skill-category">
+                        <h3>🗄️ Banco de Dados & Cloud</h3>
+                        <div class="skill-tags">
+                            <span class="tag tag-highlight">PostgreSQL</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">OracleDB</span>
+                            <span class="tag">SQL Relacional</span>
+                            <span class="tag">AWS (EC2, S3, RDS)</span>
+                        </div>
+                    </div>
+
+                    <!-- Infra e Ferramentas -->
+                    <div class="skill-category">
+                        <h3>🛠️ Ferramentas & Infraestrutura</h3>
+                        <div class="skill-tags">
+                            <span class="tag tag-highlight">Git & GitHub</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">Windows Server / AD</span>
+                            <span class="tag">Redes / MikroTik</span>
+                            <span class="tag">ERP / Processos</span>
+                            <span class="tag">Inglês Técnico</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EXPERIÊNCIA & FORMAÇÃO -->
+            <section>
+                <h2 class="section-title">Experiência & Formação</h2>
+                <div class="timeline">
+                    <!-- Experiência 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-title">Estagiário de No-Code & Suporte ERP</span>
+                            <span class="timeline-date">Mar 2026 &mdash; Presente</span>
+                        </div>
+                        <div class="timeline-company">LCI Soluções &bull; Recife, PE</div>
+                        <p class="timeline-desc">
+                            Atendimento e suporte técnico aos usuários de sistema ERP corporativo. Diagnóstico e resolução de problemas aplicando lógica de programação, automação de fluxos e acompanhamento contínuo de processos e dados do negócio.
+                        </p>
+                    </div>
+
+                    <!-- Experiência 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-title">Suporte de TI & Infraestrutura</span>
+                            <span class="timeline-date">Set 2022 &mdash; Mar 2025</span>
+                        </div>
+                        <div class="timeline-company">GSC Construções &bull; Jaboatão dos Guararapes, PE</div>
+                        <p class="timeline-desc">
+                            Administração de servidores Windows Server (Active Directory, DNS, DHCP), rotinas de backup, infraestrutura de rede básica com MikroTik, suporte técnico a usuários e sistemas operacionais Windows e Linux.
+                        </p>
+                    </div>
+
+                    <!-- Educação 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-title">Superior em Análise e Desenvolvimento de Sistemas</span>
+                            <span class="timeline-date">Ago 2026 &mdash; Dez 2028 (em andamento)</span>
+                        </div>
+                        <div class="timeline-company">FICR &bull; Programa Embarque Digital</div>
+                        <p class="timeline-desc">
+                            Estruturas de Dados, Algoritmos, Engenharia de Software, Testes e Qualidade (QA), Banco de Dados Relacional e Práticas Ágeis (Scrum/Kanban).
+                        </p>
+                    </div>
+
+                    <!-- Educação 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <span class="timeline-title">Técnico em Redes de Computadores</span>
+                            <span class="timeline-date">Jan 2020 &mdash; Dez 2022</span>
+                        </div>
+                        <div class="timeline-company">ETEMAC - Escola Tecnica</div>
+                        <p class="timeline-desc">
+                            Redes de computadores, protocolos de comunicação, introdução à programação e bancos de dados.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Luiz Gustavo. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="mailto:luizgustavolb2025@gmail.com">luizgustavolb2025@gmail.com</a>
+                <a href="https://www.linkedin.com/in/luiz-gustavo-p" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/CostelaGit" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
 </body>
-
 </html>

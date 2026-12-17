@@ -3,33 +3,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projetos desenvolvidos por Luiz Gustavo - Backend Java, Spring Boot e Inteligência Artificial">
     <link rel="stylesheet" href="stylesheet.css">
-    <title>Luiz Gustavo | Portfólio</title>
+    <title>Projetos | Luiz Gustavo</title>
 </head>
 <body>
-    <div class="portfolio">
-        <nav>
-            <a href="index.html">Sobre mim</a>
-            <a href="certificacoes.html">Certificações/Cursos</a>
-            <a href="projetos.html">Projetos</a>
-        </nav>
 
-        <main>
-            <h1>Projetos</h1>
-            <ol>
-                <li><a href="https://github.com/CostelaGit/desafioCadastro">Desafio PROGRAMAÇÃO - Sistema de Cadastros 🚀</a></li>
-                <li><a href="https://github.com/CostelaGit/API-ALMOXARIFADO">API Almoxarifado - Aprendendo Spring boot</a></li>
-                <li><a href="https://github.com/Joshua-Brito/ZELO-AKCIT-CAMP">ZELO-AKCIT-CAMP - HACKATON</a></li>
-            </ol>
-            <h2>Pela FICR</h2>
-            <ol>
-                <li><a href="https://github.com/CostelaGit/Zelo---Tecnologia-Que-Cuida">Zelo - Tecnologia Que Cuida</a></li>
-            </ol>
-        </main>
+    <!-- CABEÇALHO / NAVEGAÇÃO -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo-text">Luiz Gustavo<span>.dev</span></a>
+            <nav>
+                <a href="index.html">Sobre mim</a>
+                <a href="projetos.html" class="active">Projetos</a>
+                <a href="certificacoes.html">Certificações</a>
+            </nav>
+        </div>
+    </header>
 
-        <footer>
-            <p>Contato: luizgustavolb2025@gmail.com</p>
-        </footer>
-    </div>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <div class="container">
+
+            <div class="page-header">
+                <h1>Projetos em Destaque</h1>
+                <p>Aplicações práticas com foco em regras de negócio, APIs RESTful, POO e inteligência artificial.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- PROJETO 1: ZELO (HACKATHON ORACLE + B3) -->
+                <article class="project-card" id="zelo">
+                    <div>
+                        <div class="project-header">
+                            <h2 class="project-title">Zelo &mdash; Ecossistema de IA para o SUS</h2>
+                            <span class="project-badge featured">🏆 4º AKCIT Camp 2026</span>
+                        </div>
+                        <p class="project-desc">
+                            Solução GovTech/HealthTech baseada em agentes autônomos de IA desenvolvida no AKCIT Camp para erradicar filas da madrugada e viagens perdidas nas Unidades Básicas de Saúde (UBS) do Recife.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Orquestração multiagente utilizando SDK do Google Gemini com <em>Function Calling</em> e RAG sobre dados abertos de 22 UBSs reais.</li>
+                            <li>Cálculo geoespacial via fórmula de Haversine integrado com ViaCEP para recomendação de unidades abertas mais próximas.</li>
+                            <li>Arquitetura resiliente com PostgreSQL 16, fallbacks determinísticos e containerização completa com Docker Compose.</li>
+                        </ul>
+                        <div class="project-techs">
+                            <span class="tag tag-highlight">Node.js</span>
+                            <span class="tag tag-highlight">Google Gemini AI</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Docker Compose</span>
+                            <span class="tag">Geolocalização / Haversine</span>
+                            <span class="tag">REST API</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/Joshua-Brito/ZELO-AKCIT-CAMP" target="_blank" rel="noopener noreferrer" class="project-link">
+                            ⭐ Repositório Principal (GitHub)
+                        </a>
+                        <a href="https://github.com/CostelaGit/Zelo---Tecnologia-Que-Cuida" target="_blank" rel="noopener noreferrer" class="project-link">
+                            📂 Fork / Versão FICR
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PROJETO 2: SISTEMA DE CADASTROS / PETS (JAVA POO) -->
+                <article class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <h2 class="project-title">Sistema de Gestão & Adoção de Pets (CLI)</h2>
+                            <span class="project-badge backend">☕ Java & Orientação a Objetos</span>
+                        </div>
+                        <p class="project-desc">
+                            Aplicação de linha de comando robusta construída em Java puro para controle e adoção de animais em abrigos, focada nas boas práticas da programação orientada a objetos e convenções de código limpo.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Manipulação de arquivos via Java I/O (File Systems) para persistência segura e formatação padronizada de registros.</li>
+                            <li>Tratamento detalhado de exceções customizadas para validação de regras de negócio, limites e formatações.</li>
+                            <li>Mecanismo de busca multi-critério case-insensitive e uso de Enums e constantes para integridade dos dados.</li>
+                        </ul>
+                        <div class="project-techs">
+                            <span class="tag tag-highlight">Java</span>
+                            <span class="tag tag-highlight">POO</span>
+                            <span class="tag">Java I/O</span>
+                            <span class="tag">Exceções Customizadas</span>
+                            <span class="tag">Clean Code</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/CostelaGit/desafioCadastro" target="_blank" rel="noopener noreferrer" class="project-link">
+                            ⭐ Ver Código no GitHub
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PROJETO 3: API ALMOXARIFADO (SPRING BOOT) -->
+                <article class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <h2 class="project-title">API Almoxarifado</h2>
+                            <span class="project-badge backend">🚀 Spring Boot REST API</span>
+                        </div>
+                        <p class="project-desc">
+                            API RESTful desenvolvida com Spring Boot voltada para controle de estoque, inventário e movimentações de almoxarifado corporativo.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Estruturação em arquitetura em camadas (Controller, Service, Repository e DTOs).</li>
+                            <li>Persistência relacional utilizando Spring Data JPA e Hibernate com validações via Bean Validation.</li>
+                            <li>Padronização de retornos HTTP e tratamento global de erros da API.</li>
+                        </ul>
+                        <div class="project-techs">
+                            <span class="tag tag-highlight">Em Desenvolvimento</span>
+                            <span class="tag tag-highlight">Java</span>
+                            <span class="tag tag-highlight">Spring Boot</span>
+                            <span class="tag">Spring Data JPA</span>
+                            <span class="tag">RESTful API</span>
+                            <span class="tag">SQL Relacional</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/CostelaGit/API-ALMOXARIFADO" target="_blank" rel="noopener noreferrer" class="project-link">
+                            ⭐ Ver Código no GitHub
+                        </a>
+                    </div>
+                </article>
+
+                <!-- ======================================================================
+                     MODELO PARA NOVO PROJETO (Fácil de manter e adicionar mais projetos):
+                     Copie o bloco abaixo, desfaça os comentários e preencha com seus dados!
+                     ======================================================================
+                <article class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <h2 class="project-title">Nome do Projeto</h2>
+                            <span class="project-badge backend">Categoria / Status</span>
+                        </div>
+                        <p class="project-desc">
+                            Breve resumo de 1 ou 2 frases sobre o que o projeto resolve.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Destaque técnico ou arquitetural 1.</li>
+                            <li>Destaque técnico ou arquitetural 2.</li>
+                        </ul>
+                        <div class="project-techs">
+                            <span class="tag tag-highlight">Tecnologia 1</span>
+                            <span class="tag">Tecnologia 2</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/CostelaGit/SEU-REPOSITORIO" target="_blank" rel="noopener noreferrer" class="project-link">
+                            ⭐ Ver Código no GitHub
+                        </a>
+                    </div>
+                </article>
+                ====================================================================== -->
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Luiz Gustavo. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="mailto:luizgustavolb2025@gmail.com">luizgustavolb2025@gmail.com</a>
+                <a href="https://www.linkedin.com/in/luiz-gustavo-p" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/CostelaGit" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
 </body>
 </html>
